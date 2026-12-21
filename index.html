@@ -1,0 +1,51 @@
+<!doctype html><html><head><title>Multibridge</title><meta name="description" content="Give what you no longer need. Clothes, books and food reach the people who need them."><meta name="theme-color" content="#b5532c"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Multibridge"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icons/icon-192.png" type="image/png"><link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<section id="login" class="login" hidden aria-labelledby="login-title">
+  <div class="login-card">
+    <h1 id="login-title">Multibridge</h1>
+    <div id="login-pick">
+      <h2>Which best describes you?</h2>
+      <div class="login-choices">
+        <button type="button" class="login-choice" data-login="receiver"><strong>I need items</strong><span>Find food, books and clothes that others have given.</span></button>
+        <button type="button" class="login-choice" data-login="provider"><strong>I give or sell items</strong><span>Post food, used books and clothes for people who need them.</span></button>
+      </div>
+    </div>
+    <form id="auth-form" hidden novalidate>
+      <button type="button" class="btn" id="auth-back">Back</button>
+      <h2 id="auth-heading">Sign in</h2>
+      <div id="auth-name-wrap" hidden>
+        <label for="auth-name">Full name</label>
+        <input id="auth-name" type="text" autocomplete="name">
+      </div>
+      <label for="auth-email">Email</label>
+      <input id="auth-email" type="email" autocomplete="email">
+      <label for="auth-pw">Password</label>
+      <input id="auth-pw" type="password" autocomplete="current-password" minlength="6">
+      <p id="auth-err" class="login-err" role="alert" hidden></p>
+      <p id="auth-info" class="auth-info" role="status" hidden></p>
+      <button class="btn primary" type="submit" id="auth-submit">Sign in</button>
+      <button type="button" class="btn" id="auth-resend" hidden>Send verification email again</button>
+      <button type="button" class="btn" id="auth-toggle">New here? Create an account</button>
+      <button type="button" class="btn" id="auth-forgot">Forgot password?</button>
+    </form>
+  </div>
+</section>
+
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<div class="top"><div class="top-in" id="topbar"></div></div>
+<div class="wrap"><main id="app"></main></div>
+<div id="modalHost"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<nav id="bnav" class="bnav" aria-label="Sections"></nav>
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<script src="assets/js/app.js"></script>
+<script type="module" src="assets/js/auth.js"></script>
+</body></html>
